@@ -1109,9 +1109,6 @@ CrossCam отобразит результат выравнивания на э�
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(внимание: изображения будут удалены, если CrossCam будет удален)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Сохраняйте изображения с методом просмотра в имени файла.</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Сохраните в специальную подпапку/альбом «CrossCam».</value>
   </data>

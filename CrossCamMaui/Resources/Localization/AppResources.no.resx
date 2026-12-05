@@ -1109,9 +1109,6 @@ Den enkleste måten å dempe effekten toe-in har på parallaksen til bakgrunnsob
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(advarsel: bilder der vil bli slettet hvis CrossCam avinstalleres)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Lagre bilder med visningsmetode i filnavnet</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Lagre i dedikert "CrossCam" undermappe/album</value>
   </data>

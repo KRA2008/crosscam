@@ -1109,9 +1109,6 @@ Helpoin tapa lieventää varpaan vaikutusta taustaobjektien parallaksiin on vain
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(varoitus: kuvat poistetaan, jos CrossCam poistetaan)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Tallenna kuvat katselumenetelmällä tiedostonimessä</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Tallenna omaan "CrossCam"-alikansioon/albumiin</value>
   </data>

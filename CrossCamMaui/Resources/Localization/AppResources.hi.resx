@@ -1109,9 +1109,6 @@
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(चेतावनी: यदि क्रॉसकैम अनइंस्टॉल किया गया तो वहां मौजूद तस्वीरें हटा दी जाएंगी)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>फ़ाइल नाम में दृश्य विधि से छवियाँ सहेजें</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>समर्पित "क्रॉसकैम" सबफ़ोल्डर/एल्बम में सहेजें</value>
   </data>

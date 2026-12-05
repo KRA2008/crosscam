@@ -1109,9 +1109,6 @@ CrossCam 讓您進行縮放的另一種方式是在捕捉兩側後在視圖模�
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>（警告：若移除 CrossCam，該處圖片將被刪除）</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>使用檔案名稱中的 view 方法儲存映像</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>儲存到專用的“CrossCam”子資料夾/相簿中</value>
   </data>

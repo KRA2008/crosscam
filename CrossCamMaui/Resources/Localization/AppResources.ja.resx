@@ -1109,9 +1109,6 @@ CrossCam で 3D (「ステレオグラム」と呼ばれる) を見るには、�
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(警告: CrossCam をアンインストールすると、そこにある写真は削除されます)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>ファイル名に view メソッドを指定して画像を保存する</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>専用の「CrossCam」サブフォルダー/アルバムに保存します</value>
   </data>

@@ -1109,9 +1109,6 @@ Cara paling mudah untuk mengurangkan kesan toe-in pada paralaks objek latar bela
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(amaran: gambar di sana akan dipadamkan jika CrossCam dinyahpasang)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Simpan imej dengan kaedah paparan dalam nama fail</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Simpan ke dalam subfolder/album "CrossCam" khusus</value>
   </data>

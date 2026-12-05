@@ -1108,9 +1108,6 @@ The easiest way to mitigate the effect toe-in has on the parallax of background 
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value> (warning: pictures there will be deleted if CrossCam is uninstalled)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Save images with view method in the filename</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Save into dedicated "CrossCam" subfolder/album</value>
   </data>

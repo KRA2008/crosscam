@@ -1109,9 +1109,6 @@ Cea mai ușoară modalitate de a atenua efectul pe care îl are îndreptarea asu
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(atenție: imaginile de acolo vor fi șterse dacă CrossCam este dezinstalat)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Salvați imaginile cu metoda de vizualizare în numele fișierului</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Salvați în subdosarul/albumul dedicat „CrossCam”.</value>
   </data>

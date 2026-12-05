@@ -1109,9 +1109,6 @@ Cara termudah untuk mengurangi efek toe-in pada paralaks objek latar belakang ad
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(peringatan: gambar di sana akan terhapus jika CrossCam di-uninstall)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Simpan gambar dengan metode tampilan di nama file</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Simpan ke dalam subfolder/album "CrossCam" khusus</value>
   </data>

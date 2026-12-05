@@ -225,16 +225,6 @@
         IsToggled="{Binding Settings.SaveIntoSeparateFolders1}"/>
 
     <Label Grid.Row="16"
-           Grid.Column="0"
-           Grid.ColumnSpan="3"
-           Text="{x:Static localization:AppResources.Settings_Saving_FilenameLabels}"
-           IsVisible="{OnPlatform Android=True,iOS=False}"/>
-    <Switch Grid.Row="16"
-            Grid.Column="3"
-            IsToggled="{Binding Settings.SaveWithViewMethodInFilename}"
-            IsVisible="{OnPlatform Android=True,iOS=False}"/>
-
-    <Label Grid.Row="17"
        Grid.Column="0"
        Grid.ColumnSpan="2"
        IsVisible="{Binding CanSaveToArbitraryDirectory}">
@@ -245,7 +235,7 @@
             </FormattedString>
         </Label.FormattedText>
     </Label>
-    <Button Grid.Row="17"
+    <Button Grid.Row="16"
         Grid.Column="2"
         Grid.ColumnSpan="2"
         Command="{Binding ChooseDirectory}"
@@ -267,14 +257,14 @@
         </Button.Triggers>
     </Button>
 
-    <Button Grid.Row="17"
+    <Button Grid.Row="16"
         Grid.Column="2"
         Grid.ColumnSpan="2"
         Command="{Binding ClearDirectory}"
         Text="{x:Static localization:AppResources.Settings_Saving_Reset}"
         IsVisible="{Binding Settings.SavingDirectory, Converter={toolkit:IsNotNullConverter}}"/>
 
-    <Label Grid.Row="18"
+    <Label Grid.Row="17"
        Grid.Column="0"
        Grid.ColumnSpan="2"
        Text="{Binding ExternalDirectory, StringFormat='{0}'}"
@@ -287,7 +277,7 @@
             </FormattedString>
         </Label.FormattedText>
     </Label>
-    <Switch Grid.Row="18"
+    <Switch Grid.Row="17"
         Grid.Column="3"
         IsToggled="{Binding Settings.SaveToExternal}"
         IsVisible="{Binding CanSaveToExternalDirectory}"/>

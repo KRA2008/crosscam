@@ -1109,9 +1109,6 @@ CrossCam תציג את תוצאת היישור על מסך המצלמה מתחת
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(אזהרה: תמונות שם יימחקו אם CrossCam תוסר)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>שמור תמונות עם שיטת תצוגה בשם הקובץ</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>שמור בתיקיית משנה/אלבום ייעודית "CrossCam".</value>
   </data>

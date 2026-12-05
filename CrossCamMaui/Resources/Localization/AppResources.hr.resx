@@ -1109,9 +1109,6 @@ Najlakši način za ublažavanje učinka toe-in na paralaksu pozadinskih objekat
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(upozorenje: slike će biti izbrisane ako se CrossCam deinstalira)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Spremite slike s metodom prikaza u nazivu datoteke</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Spremite u namjensku podmapu/album "CrossCam".</value>
   </data>

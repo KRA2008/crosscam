@@ -1109,9 +1109,6 @@
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(προειδοποίηση: οι εικόνες εκεί θα διαγραφούν εάν απεγκατασταθεί το CrossCam)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Αποθήκευση εικόνων με τη μέθοδο προβολής στο όνομα αρχείου</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Αποθήκευση στον αποκλειστικό υποφάκελο/άλμπουμ "CrossCam".</value>
   </data>

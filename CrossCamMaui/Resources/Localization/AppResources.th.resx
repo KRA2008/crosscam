@@ -1109,9 +1109,6 @@ CrossCam จะแสดงผลการจัดตำแหน่งบน�
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(คำเตือน: รูปภาพจะถูกลบหากถอนการติดตั้ง CrossCam)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>บันทึกภาพด้วยวิธีดูในชื่อไฟล์</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>บันทึกลงในโฟลเดอร์ย่อย/อัลบั้ม "CrossCam" โดยเฉพาะ</value>
   </data>

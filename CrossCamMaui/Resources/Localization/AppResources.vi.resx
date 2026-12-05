@@ -1109,9 +1109,6 @@ Cách dễ nhất để giảm thiểu hiệu ứng toe-in đối với thị sa
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(cảnh báo: hình ảnh sẽ bị xóa nếu gỡ cài đặt CrossCam)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Lưu hình ảnh với phương thức xem trong tên tệp</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Lưu vào thư mục/album con "CrossCam" chuyên dụng</value>
   </data>

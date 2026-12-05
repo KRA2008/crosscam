@@ -1109,9 +1109,6 @@ Der einfachste Weg, den Effekt der Vorspur auf die Parallaxe von Hintergrundobje
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(Achtung: Bilder dort werden gelöscht, wenn CrossCam deinstalliert wird)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Speichern Sie Bilder mit der Ansichtsmethode im Dateinamen</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Speichern Sie im speziellen Unterordner/Album „CrossCam“.</value>
   </data>

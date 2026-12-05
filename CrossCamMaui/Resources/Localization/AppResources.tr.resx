@@ -1109,9 +1109,6 @@ Arka plan nesnelerinin paralaksı üzerindeki parmak izi etkisini azaltmanın en
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(uyarı: CrossCam kaldırılırsa buradaki resimler silinecektir)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Görüntüleri dosya adına görüntüleme yöntemiyle kaydedin</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Özel "CrossCam" alt klasörüne/albümüne kaydedin</value>
   </data>

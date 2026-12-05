@@ -1109,9 +1109,6 @@ Nejjednodušší způsob, jak zmírnit vliv sbíhavosti na paralaxu objektů na 
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(varování: obrázky budou smazány, pokud CrossCam odinstalujete)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Uložte obrázky pomocí metody zobrazení v názvu souboru</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Uložte do vyhrazené podsložky/alba „CrossCam“.</value>
   </data>

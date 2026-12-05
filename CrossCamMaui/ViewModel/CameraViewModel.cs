@@ -947,6 +947,8 @@ namespace CrossCam.ViewModel
                 {
                     await Task.Run(async () =>
                     {
+                        var timestamp = DateTime.Now.ToString("yyyyMMddHHmmssfffffff");
+
                         if (Settings.SaveSidesSeparately)
                         {
                             Analytics.TrackEvent(SAVE_EVENT, new Dictionary<string, object>
@@ -962,13 +964,13 @@ namespace CrossCam.ViewModel
 
                             canvas.DrawBitmap(LeftCapture, 0, 0, new SKSamplingOptions(SKFilterMode.Nearest));
 
-                            await SaveSurfaceSnapshot(tempSurface, AppResources.SaveModes_Separate, AppResources.Left);
+                            await SaveSurfaceSnapshot(tempSurface, timestamp, AppResources.SaveModes_Separate, AppResources.Left);
 
                             canvas.Clear();
 
                             canvas.DrawBitmap(RightCapture, 0, 0, new SKSamplingOptions(SKFilterMode.Nearest));
 
-                            await SaveSurfaceSnapshot(tempSurface, AppResources.SaveModes_Separate, AppResources.Right);
+                            await SaveSurfaceSnapshot(tempSurface, timestamp, AppResources.SaveModes_Separate, AppResources.Right);
                         }
 
                         var joinedImageSize = DrawTool.CalculateJoinedImageSizeOrientedWithEditsNoBorder(Edits, Settings,
@@ -1024,7 +1026,7 @@ namespace CrossCam.ViewModel
                                 Edits, 
                                 DrawMode.Cross, WasCapturePaired, withSwap: swapNeeded);
 
-                            await SaveSurfaceSnapshot(tempSurface, AppResources.SaveModes_Cross);
+                            await SaveSurfaceSnapshot(tempSurface, timestamp, AppResources.SaveModes_Cross);
                         }
 
                         if (Settings.SaveForParallel)
@@ -1044,7 +1046,7 @@ namespace CrossCam.ViewModel
                                 Edits, 
                                 DrawMode.Parallel, WasCapturePaired, withSwap: !swapNeeded);
 
-                            await SaveSurfaceSnapshot(tempSurface, AppResources.SaveModes_Parallel);
+                            await SaveSurfaceSnapshot(tempSurface, timestamp, AppResources.SaveModes_Parallel);
                         }
 
                         if (Settings.SaveForRedCyanAnaglyph)
@@ -1053,7 +1055,7 @@ namespace CrossCam.ViewModel
                             {
                                 {SAVE_TYPE, "red cyan anaglyph"}
                             });
-                            await DrawAnaglyph(DrawMode.RedCyanAnaglyph, swapNeeded);
+                            await DrawAnaglyph(DrawMode.RedCyanAnaglyph, timestamp, swapNeeded);
                         }
 
                         if (Settings.SaveForGrayscaleAnaglyph)
@@ -1062,7 +1064,7 @@ namespace CrossCam.ViewModel
                             {
                                 {SAVE_TYPE, "grayscale anaglyph"}
                             });
-                            await DrawAnaglyph(DrawMode.GrayscaleRedCyanAnaglyph, swapNeeded);
+                            await DrawAnaglyph(DrawMode.GrayscaleRedCyanAnaglyph, timestamp, swapNeeded);
                         }
 
                         if (Settings.SaveForDuboisAnaglyph)
@@ -1071,7 +1073,7 @@ namespace CrossCam.ViewModel
                             {
                                 {SAVE_TYPE, "dubois anaglyph"}
                             });
-                            await DrawAnaglyph(DrawMode.DuboisRedCyanAnaglyph, swapNeeded);
+                            await DrawAnaglyph(DrawMode.DuboisRedCyanAnaglyph, timestamp, swapNeeded);
                         }
 
                         if (Settings.SaveRedundantFirstSide)
@@ -1091,7 +1093,7 @@ namespace CrossCam.ViewModel
 
                             canvas.DrawBitmap(targetBitmap, 0, 0, new SKSamplingOptions(SKCubicResampler.Mitchell));
 
-                            await SaveSurfaceSnapshot(tempSurface, AppResources.SaveModes_Single);
+                            await SaveSurfaceSnapshot(tempSurface, timestamp, AppResources.SaveModes_Single);
                         }
 
                         if (Settings.SaveForTriple)
@@ -1120,7 +1122,7 @@ namespace CrossCam.ViewModel
                             tripleCanvas.DrawSurface(doubleSurface, 0, 0);
                             tripleCanvas.DrawSurface(doubleSurface, tripleOffset, 0);
 
-                            await SaveSurfaceSnapshot(tripleSurface, AppResources.SaveModes_Triple);
+                            await SaveSurfaceSnapshot(tripleSurface, timestamp, AppResources.SaveModes_Triple);
                         }
 
                         if (Settings.SaveForQuad)
@@ -1162,7 +1164,7 @@ namespace CrossCam.ViewModel
                             quadCanvas.DrawSurface(doublePlainSurface, 0, 0);
                             quadCanvas.DrawSurface(doubleSwapSurface, 0, (int)quadOffset);
 
-                            await SaveSurfaceSnapshot(quadSurface, AppResources.SaveModes_Quad);
+                            await SaveSurfaceSnapshot(quadSurface, timestamp, AppResources.SaveModes_Quad);
                         }
 
                         if (Settings.SaveForCardboard)
@@ -1191,7 +1193,7 @@ namespace CrossCam.ViewModel
                             Settings.AddBorder2 = withBorderTemp;
                             Settings.SaveWithFuseGuide = fuseGuideTemp;
 
-                            await SaveSurfaceSnapshot(tempSurface, AppResources.SaveModes_Cardboard);
+                            await SaveSurfaceSnapshot(tempSurface, timestamp, AppResources.SaveModes_Cardboard);
                         }
 
                         TotalSavesCompleted++;
@@ -2067,7 +2069,7 @@ namespace CrossCam.ViewModel
             }
         }
 
-        private async Task DrawAnaglyph(DrawMode type, bool withSwap)
+        private async Task DrawAnaglyph(DrawMode type, string timestamp, bool withSwap)
         {
             var overlayedSize = DrawTool.CalculateOverlayedImageSizeOrientedWithEditsNoBorder(Edits, Settings, LeftCapture,
                 LeftAlignmentTransform, RightCapture, RightAlignmentTransform);
@@ -2099,7 +2101,7 @@ namespace CrossCam.ViewModel
                     break;
             }
 
-            await SaveSurfaceSnapshot(tempSurface, anaglyphType);
+            await SaveSurfaceSnapshot(tempSurface, timestamp, anaglyphType);
         }
 
         protected override void ViewIsDisappearing(object sender, EventArgs e)
@@ -2140,7 +2142,7 @@ namespace CrossCam.ViewModel
             }
         }
 
-        private async Task SaveSurfaceSnapshot(SKSurface surface, string methodModifier, string side = null)
+        private async Task SaveSurfaceSnapshot(SKSurface surface, string timestamp, string methodModifier, string side = null)
         {
             using var skImage = surface.Snapshot();
             using var encoded = skImage.Encode(SKEncodedImageFormat.Jpeg, 100);
@@ -2148,7 +2150,7 @@ namespace CrossCam.ViewModel
                 encoded.ToArray(),
                 Settings.SavingDirectory,
                 Settings.SaveIntoDedicatedFolder2 ? "CrossCam" : Settings.SaveIntoSeparateFolders1 ? "CrossCam " + methodModifier : "",
-                Settings.SaveWithViewMethodInFilename ? " " + methodModifier + (side != null ? " " + side : "") : "",
+                "CrossCam_" + methodModifier.Replace(" ", "") + "_" + timestamp + (side == null ? "" : "_" + side),
                 Settings.SaveToExternal);
         }
 
@@ -2288,6 +2290,7 @@ namespace CrossCam.ViewModel
                                 AlignmentConfidence = "KP";
                             }
 
+                            var timestamp = DateTime.Now.ToString("yyyyMMddHHmmssfffffff");
                             if (Settings.AlignmentSettings.DrawKeypointMatches &&
                                 alignedResult.DrawnDirtyMatches != null)
                             {
@@ -2321,7 +2324,7 @@ namespace CrossCam.ViewModel
                                     countFont,
                                     countPaint);
 
-                                await SaveSurfaceSnapshot(dirtyMatchesSurface, AppResources.Page_Camera_KeyPoints);
+                                await SaveSurfaceSnapshot(dirtyMatchesSurface, timestamp, AppResources.Page_Camera_KeyPoints);
 
 
                                 if ((Settings.AlignmentSettings.DiscardOutliersBySlope2 ||
@@ -2348,7 +2351,7 @@ namespace CrossCam.ViewModel
                                         countFont,
                                         countPaint);
 
-                                    await SaveSurfaceSnapshot(cleanMatchesSurface, AppResources.Page_Camera_KeyPoints);
+                                    await SaveSurfaceSnapshot(cleanMatchesSurface, timestamp, AppResources.Page_Camera_KeyPoints);
                                 }
                             }
 
@@ -2375,7 +2378,7 @@ namespace CrossCam.ViewModel
                                         Style = SKPaintStyle.Fill
                                     });
 
-                                await SaveSurfaceSnapshot(surface, AppResources.Page_Camera_Warped);
+                                await SaveSurfaceSnapshot(surface, timestamp, AppResources.Page_Camera_Warped);
                             }
 
                             if (Settings.IsCaptureLeftFirst)

@@ -2783,15 +2783,6 @@ namespace CrossCam.Resources.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Save images with view method in the filename.
-        /// </summary>
-        internal static string Settings_Saving_FilenameLabels {
-            get {
-                return ResourceManager.GetString("Settings.Saving.FilenameLabels", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Save into dedicated &quot;CrossCam&quot; subfolder/album.
         /// </summary>
         internal static string Settings_Saving_Folder {

@@ -1109,9 +1109,6 @@ De eenvoudigste manier om het effect van toespoor op de parallax van achtergrond
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(waarschuwing: foto's daar worden verwijderd als CrossCam wordt verwijderd)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Sla afbeeldingen op met de weergavemethode in de bestandsnaam</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Opslaan in speciale "CrossCam" submap/album</value>
   </data>

@@ -1109,9 +1109,6 @@ Il modo più semplice per mitigare l'effetto della convergenza sulla parallasse 
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(attenzione: le immagini verranno eliminate se CrossCam viene disinstallata)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Salva le immagini con il metodo di visualizzazione nel nome del file</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Salva nella sottocartella/album dedicata "CrossCam".</value>
   </data>

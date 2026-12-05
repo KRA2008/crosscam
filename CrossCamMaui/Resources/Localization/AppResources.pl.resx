@@ -1109,9 +1109,6 @@ Najprostszym sposobem na złagodzenie wpływu zbieżności na paralaksę obiekt�
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(uwaga: znajdujące się tam zdjęcia zostaną usunięte, jeśli CrossCam zostanie odinstalowany)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Zapisz obrazy metodą widoku w nazwie pliku</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Zapisz w dedykowanym podfolderze/albumie „CrossCam”.</value>
   </data>

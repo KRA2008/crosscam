@@ -1109,9 +1109,6 @@ CrossCam 让您进行缩放的另一种方式是在捕获两侧后在视图模�
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>（警告：如果卸载CrossCam，其中的图片将会被删除）</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>使用文件名中的 view 方法保存图像</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>保存到专用的“CrossCam”子文件夹/相册中</value>
   </data>

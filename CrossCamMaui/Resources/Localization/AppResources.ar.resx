@@ -1109,9 +1109,6 @@
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(تحذير: سيتم حذف الصور الموجودة هناك إذا تم إلغاء تثبيت CrossCam)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>حفظ الصور بطريقة العرض في اسم الملف</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>احفظ في المجلد الفرعي/الألبوم المخصص لـ "CrossCam".</value>
   </data>

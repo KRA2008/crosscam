@@ -1109,9 +1109,6 @@ CrossCam에서 3D("스테레오그램"이라고 함)를 보려면 빨간색/청�
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(경고: CrossCam을 제거하면 거기에 있는 사진이 삭제됩니다)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>파일 이름에 view 메소드를 사용하여 이미지를 저장합니다.</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>전용 "CrossCam" 하위 폴더/앨범에 저장</value>
   </data>

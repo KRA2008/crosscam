@@ -1109,9 +1109,6 @@ Den nemmeste måde at afbøde den effekt, som toe-in har på parallaksen af ​�
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(advarsel: billeder der vil blive slettet, hvis CrossCam afinstalleres)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Gem billeder med visningsmetode i filnavnet</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Gem i dedikeret "CrossCam" undermappe/album</value>
   </data>

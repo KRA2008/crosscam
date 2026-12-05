@@ -1109,9 +1109,6 @@ La manera més senzilla de mitigar l'efecte que té el toe-in sobre la paral·la
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(advertència: les imatges s'eliminaran si es desinstal·la CrossCam)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Deseu les imatges amb el mètode de visualització al nom del fitxer</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Desa a la subcarpeta/àlbum dedicat "CrossCam".</value>
   </data>

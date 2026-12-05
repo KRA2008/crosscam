@@ -1109,9 +1109,6 @@ Det enklaste sättet att mildra den effekt som toe-in har på parallaxen hos bak
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(varning: bilder där kommer att raderas om CrossCam avinstalleras)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Spara bilder med visningsmetod i filnamnet</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Spara i en dedikerad "CrossCam"-undermapp/album</value>
   </data>

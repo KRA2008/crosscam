@@ -1109,9 +1109,6 @@ Le moyen le plus simple d'atténuer l'effet du pincement sur la parallaxe des ob
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(attention : les photos seront supprimées si CrossCam est désinstallé)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Enregistrer les images avec la méthode d'affichage dans le nom de fichier</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Enregistrez dans le sous-dossier/album dédié "CrossCam"</value>
   </data>

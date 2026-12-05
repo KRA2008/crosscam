@@ -1109,9 +1109,6 @@ A háttérobjektumok parallaxisára gyakorolt ​​hatás csökkentésének leg
   <data name="Settings.Saving.ExternalWarning" xml:space="preserve">
     <value>(figyelmeztetés: a CrossCam eltávolítása esetén a képek törlődnek)</value>
   </data>
-  <data name="Settings.Saving.FilenameLabels" xml:space="preserve">
-    <value>Mentse el a képeket a fájlnévben található megtekintési móddal</value>
-  </data>
   <data name="Settings.Saving.Folder" xml:space="preserve">
     <value>Mentse a dedikált „CrossCam” almappába/albumba</value>
   </data>
