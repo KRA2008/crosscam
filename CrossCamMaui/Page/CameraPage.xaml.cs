@@ -1,4 +1,7 @@
-﻿using AVKit;
+﻿#if __IOS__
+using AVKit;
+using UIKit;
+#endif
 using CommunityToolkit.Mvvm.Messaging;
 using CrossCam.CustomElement;
 using CrossCam.Model;
@@ -10,7 +13,6 @@ using SkiaSharp.Views.Maui;
 using System.ComponentModel;
 using System.Diagnostics;
 using System.Timers;
-using UIKit;
 using Image = Microsoft.Maui.Controls.Image;
 using PointF = System.Drawing.PointF;
 using Rect = Microsoft.Maui.Graphics.Rect;
@@ -1438,7 +1440,7 @@ namespace CrossCam.Page
             EvaluateSensors(!message.Value);
         }
 
-#if IOS
+#if __IOS__
         protected override void OnHandlerChanged()
         {
             base.OnHandlerChanged();
