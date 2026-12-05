@@ -1439,15 +1439,15 @@ namespace CrossCam.Page
         }
 
 #if IOS
-        private AVCaptureEventInteraction _captureInteraction;
         protected override void OnHandlerChanged()
         {
             base.OnHandlerChanged();
 
-            if (Handler?.PlatformView is UIView nativeView && _captureInteraction == null)
+            if (OperatingSystem.IsIOSVersionAtLeast(17, 2) && 
+                Handler?.PlatformView is UIView nativeView)
             {
-                _captureInteraction = new AVCaptureEventInteraction(OnCaptureEvent);
-                nativeView.AddInteraction(_captureInteraction);
+                var captureInteraction = new AVCaptureEventInteraction(OnCaptureEvent);
+                nativeView.AddInteraction(captureInteraction);
             }
         }
 
