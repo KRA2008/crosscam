@@ -13,6 +13,7 @@ using Android.OS;
 using Android.Util;
 using Android.Views;
 using Android.Widget;
+using CommunityToolkit.Mvvm.Messaging;
 using CrossCam.Model;
 using CrossCam.Page;
 using CrossCam.Platforms.Android.CustomRenderer.Camera2Listeners;

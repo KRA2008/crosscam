@@ -9,10 +9,13 @@ using Android.Views;
 using AndroidX.Core.App;
 using AndroidX.Core.Content;
 using AndroidX.Core.View;
+using CommunityToolkit.Mvvm.Messaging;
+using CrossCam.Model;
 using CrossCam.Platforms.Android.CustomRenderer;
 using CrossCam.Wrappers;
 using Java.Lang;
 using Microsoft.Maui.Controls.Compatibility.Platform.Android;
+using Microsoft.Maui.LifecycleEvents;
 using Xamarin.Google.Android.Play.Core.Review;
 using Xamarin.Google.Android.Play.Core.Review.Testing;
 using AndroidGms = Android.Gms;
@@ -501,6 +504,23 @@ namespace CrossCam.Platforms.Android
             base.OnLowMemory();
             Debug.WriteLine("### LOW MEMORY! OH NO!");
             Analytics.TrackEvent("low memory");
+        }
+
+        public override bool OnKeyDown(Keycode keyCode, KeyEvent? e)
+        {
+            if (keyCode == Keycode.VolumeUp)
+            {
+                WeakReferenceMessenger.Default.Send(new VolumeButtonPressedMessage(false));
+                return true;
+            }
+
+            if (keyCode == Keycode.VolumeDown)
+            {
+                WeakReferenceMessenger.Default.Send(new VolumeButtonPressedMessage(false));
+                return true;
+            }
+
+            return base.OnKeyDown(keyCode, e);
         }
     }
 }

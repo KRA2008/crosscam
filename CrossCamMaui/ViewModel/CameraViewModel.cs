@@ -23,7 +23,7 @@ using NewRelic.MAUI.Plugin;
 
 namespace CrossCam.ViewModel
 {
-    public sealed class CameraViewModel : BaseViewModel, IRecipient<AppPauseChangedMessage>
+    public sealed class CameraViewModel : BaseViewModel, IRecipient<AppPauseChangedMessage>, IRecipient<VolumeButtonPressedMessage>
     {
         private readonly string _fullImage = AppResources.Page_Camera_LoadFullImage;
         private readonly string _singleSide = AppResources.Page_Camera_LoadSingleSide;
@@ -930,6 +930,8 @@ namespace CrossCam.ViewModel
 
             SaveCapturesCommand = new Command(async () =>
             {
+                if (IsBusy) return;
+
                 SendCommandStartAnalyticsEvent(nameof(SaveCapturesCommand));
 
                 if (!Settings.AnySaveModesOn)
@@ -1936,7 +1938,7 @@ namespace CrossCam.ViewModel
             try
             {
                 base.ViewIsAppearing(sender, e);
-                WeakReferenceMessenger.Default.Register(this);
+                WeakReferenceMessenger.Default.RegisterAll(this);
                 DependencyService.Get<IScreenKeepAwaker>()?.KeepScreenAwake();
                 _deviceDisplayWrapper.HoldScreenOn();
                 TryTriggerMovementHint();
@@ -3089,6 +3091,18 @@ namespace CrossCam.ViewModel
             if (message.Value)
             {
                 AutoconnectIfOn();
+            }
+        }
+
+        public void Receive(VolumeButtonPressedMessage message)
+        {
+            if (IsNothingCaptured || IsExactlyOnePictureTaken)
+            {
+                CapturePictureCommand.Execute(null);
+            }
+            else
+            {
+                SaveCapturesCommand.Execute(null);
             }
         }
     }

@@ -1,18 +1,20 @@
-﻿using System.ComponentModel;
-using System.Diagnostics;
-using System.Timers;
+﻿using AVKit;
 using CommunityToolkit.Mvvm.Messaging;
 using CrossCam.CustomElement;
 using CrossCam.Model;
 using CrossCam.ViewModel;
 using CrossCam.Wrappers;
-using SkiaSharp;
-using Rect = Microsoft.Maui.Graphics.Rect;
-using Timer = System.Timers.Timer;
 using Microsoft.Maui.Layouts;
+using SkiaSharp;
 using SkiaSharp.Views.Maui;
+using System.ComponentModel;
+using System.Diagnostics;
+using System.Timers;
+using UIKit;
 using Image = Microsoft.Maui.Controls.Image;
 using PointF = System.Drawing.PointF;
+using Rect = Microsoft.Maui.Graphics.Rect;
+using Timer = System.Timers.Timer;
 
 namespace CrossCam.Page
 {
@@ -1435,5 +1437,30 @@ namespace CrossCam.Page
         {
             EvaluateSensors(!message.Value);
         }
+
+#if IOS
+        private AVCaptureEventInteraction _captureInteraction;
+        protected override void OnHandlerChanged()
+        {
+            base.OnHandlerChanged();
+
+            if (Handler?.PlatformView is UIView nativeView && _captureInteraction == null)
+            {
+                _captureInteraction = new AVCaptureEventInteraction(OnCaptureEvent);
+                nativeView.AddInteraction(_captureInteraction);
+            }
+        }
+
+        private void OnCaptureEvent(AVCaptureEvent captureEvent)
+        {
+            if (captureEvent.Phase == AVCaptureEventPhase.Ended)
+            {
+                MainThread.BeginInvokeOnMainThread(() =>
+                {
+                    WeakReferenceMessenger.Default.Send(new VolumeButtonPressedMessage(false));
+                });
+            }
+        }
+#endif
     }
 }
