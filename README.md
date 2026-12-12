@@ -24,9 +24,6 @@ Testers on the CrossView subreddit: https://old.reddit.com/r/CrossView/
 
 Just do something and send it my way. Thanks.
 
-#### Things you need:
-Visual Studio 2017 with Xamarin
-
 #### How to build:
 ##### Android:
     StartUp Project: CrossCam.Droid
